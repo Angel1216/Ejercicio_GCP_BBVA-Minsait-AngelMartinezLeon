@@ -1,0 +1,49 @@
+### Health check
+GET http://localhost:8080/health
+
+### Create CREDIT event
+POST http://localhost:8080/events
+Content-Type: application/json
+
+{
+  "eventId": "EVT-001",
+  "accountId": "ACC-001",
+  "type": "CREDIT",
+  "amount": 5000,
+  "channel": "WEB",
+  "eventTime": "2026-07-13T10:00:00Z"
+}
+
+### Create DEBIT event
+POST http://localhost:8080/events
+Content-Type: application/json
+
+{
+  "eventId": "EVT-002",
+  "accountId": "ACC-001",
+  "type": "DEBIT",
+  "amount": 2500,
+  "channel": "APP",
+  "eventTime": "2026-07-13T11:00:00Z"
+}
+
+### Get all events
+GET http://localhost:8080/events
+
+### Filter by account
+GET http://localhost:8080/events?accountId=ACC-001
+
+### Account summary
+GET http://localhost:8080/accounts/ACC-001/summary
+
+### Delete one event
+DELETE http://localhost:8080/events/EVT-002
+
+### Delete a missing event - expected 404
+DELETE http://localhost:8080/events/EVT-999
+
+### Delete all events
+DELETE http://localhost:8080/events
+
+### Account without events - expected 404
+GET http://localhost:8080/accounts/ACC-999/summary

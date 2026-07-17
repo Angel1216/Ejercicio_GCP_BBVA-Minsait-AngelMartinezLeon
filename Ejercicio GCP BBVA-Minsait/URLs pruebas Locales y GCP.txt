@@ -1,0 +1,61 @@
+Despliegues BackEnd GCP
+
+	Servicio: operational-events-api
+	Región: us-central1
+	URL: https://operational-events-api-513933962505.us-central1.run.app
+
+
+Despliegues FrontEnd GCP
+
+	Servicio: operational-events-frontend
+	Región: us-central1
+	URL: https://operational-events-frontend-513933962505.us-central1.run.app
+
+
+
+
+URLs
+
+	Local
+		FrontEnd	-->	http://localhost:5500/
+		Swagger UI	-->	http://localhost:8080/swagger-ui/index.html
+		OpenAPI		-->	http://localhost:8080/v3/api-docs
+
+	GCP
+		FrontEnd	-->	https://operational-events-frontend-513933962505.us-central1.run.app
+		Swagger UI	-->	https://operational-events-api-513933962505.us-central1.run.app/swagger-ui/index.html
+		OpenAPI		-->	https://operational-events-api-513933962505.us-central1.run.app/v3/api-docs
+
+
+
+Evidencias de pruebas funcionales:
+	- 1) GCP-CloudRun_1.png
+	- 2) GCP-CloudRun_2.png
+	- 3) GCP-CloudRun_3.png
+	- 4) BackEnd - Swagger UI.png
+	- 5) BackEnd - OpenAPI.png
+	- 6) Pantalla FrontEnd_1.png
+	- 7) Pantalla FrontEnd_2.png
+	- 8) Pantalla FrontEnd_3.png
+	- 9) Pantalla FrontEnd Validaciones Basicas.png
+	- 10) Flujo FrontEnd_1.png
+	- 11) Flujo FrontEnd_2.png
+	- 12) Flujo FrontEnd_3.png
+	- 13) Flujo FrontEnd_4.png
+	- 14) Flujo FrontEnd_5.png
+	- 15) Flujo FrontEnd_6.png
+	- 16) Flujo FrontEnd_7.png
+	- 17) Flujo FrontEnd_8.png
+	- 18) Flujo FrontEnd_9.png
+	- 19) Flujo FrontEnd_10.png
+	- 20) Flujo FrontEnd_11.png
+	- 21) Flujo FrontEnd_12.png
+	- 22) Flujo FrontEnd_13.png
+	- 23) Flujo FrontEnd_14.png
+	- 24) Flujo FrontEnd_15.png
+	- 25) Flujo FrontEnd_16.png
+	- 26) Flujo FrontEnd_17.png
+	- 27) Flujo FrontEnd_18.png
+
+
+Las cuales van en el archivo ZIP "EvidenciasPruebasFuncionales"

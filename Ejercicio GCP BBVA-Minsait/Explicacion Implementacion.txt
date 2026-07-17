@@ -1,0 +1,25 @@
+Explicación del flujo
+
+El usuario accede mediante un navegador al Frontend desplegado en Cloud Run.
+
+El Frontend está construido con HTML, CSS y JavaScript y es servido mediante Nginx dentro de un contenedor de Cloud Run.
+
+Cuando el usuario realiza una operación, por ejemplo registrar un evento o consultar el resumen de una cuenta, el Frontend consume la API REST del Backend mediante HTTPS utilizando JSON.
+
+El Backend está desarrollado con Spring Boot 3 y Java 17, expone la API REST documentada con OpenAPI/Swagger y utiliza Spring Data JPA para acceder a la capa de persistencia.
+
+Finalmente, la información es almacenada en una base de datos H2 en memoria.
+
+
+¿Cómo evité perder la información?
+Como H2 mantiene la información únicamente en memoria del proceso, desplegué el Backend en Cloud Run configurando una instancia mínima y limitando el escalamiento para mantener una única instancia durante la demostración.
+
+Configuración utilizada:
+Cloud Run
+Minimum instances: 1
+Maximum instances: 1
+
+Con esta configuración:
+ - El contenedor permanece disponible durante la demostración;
+ - Todas las peticiones llegan a la misma instancia;
+ - La información almacenada en H2 permanece disponible mientras esa instancia continúe ejecutándose.
